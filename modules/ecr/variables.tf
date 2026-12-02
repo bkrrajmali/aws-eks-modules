@@ -19,3 +19,8 @@ variable "tags" {
   type    = map(string)
   default = {}
 }
+variable "keep_last_images" {
+  description = "If set, a lifecycle policy expires everything but the newest N images. null = no policy."
+  type        = number
+  default     = null
+}
