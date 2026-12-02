@@ -6,3 +6,4 @@ crash.log
 *.tfvars.json
 override.tf
 override.tf.json
+modules/**/.terraform.lock.hcl
